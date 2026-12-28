@@ -6,7 +6,7 @@ To follow the tutorial, please open PELS.ipynb in Jupyter notebook and follow th
 
 ### Terminal version
 
-If you prefer doing experiments from teh command-line, you can execute the Python files
+If you prefer doing experiments from the command-line, you can execute the Python files
 ``kernels.py`` and ``pcg.py``. The flag ``--help`` will describe how to run certain benchmarks and demos, e.g.:
 
 ```bash
@@ -17,7 +17,7 @@ python3 pcg.py --help
 
 - When updating the Python programs, try to keep the ``test_*.py`` files up to date
   and make sure that nothing breaks by regularly running ``pytest``.
-- Before commiting changes to the Jupyter notebook ``PELS.ipynb``, set up your local repo to
+- Before committing changes to the Jupyter notebook ``PELS.ipynb``, set up your local repo to
   filter out changes in execution counts etc.:
   ```bash
   pip install pre-commit
